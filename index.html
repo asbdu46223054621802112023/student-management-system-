@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f2f2f2;
+            margin:0;
+        }
+        header{
+            background:#007bff;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+        .container{
+            width:80%;
+            margin:30px auto;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+        table{
+            width:100%;
+            border-collapse:collapse;
+        }
+        table, th, td{
+            border:1px solid #ccc;
+        }
+        th{
+            background:#007bff;
+            color:white;
+        }
+        th, td{
+            padding:10px;
+            text-align:center;
+        }
+        .btn{
+            background:#28a745;
+            color:white;
+            padding:10px 20px;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+        .btn:hover{
+            background:#218838;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Student Management System</h1>
+</header>
+
+<div class="container">
+    <h2>Student Details</h2>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Year</th>
+            <th>Email</th>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Arun</td>
+            <td>BCA</td>
+            <td>III</td>
+            <td>arun@email.com</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>Priya</td>
+            <td>B.Sc CS</td>
+            <td>II</td>
+            <td>priya@email.com</td>
+        </tr>
+        <tr>
+            <td>103</td>
+            <td>Rahul</td>
+            <td>B.Com</td>
+            <td>I</td>
+            <td>rahul@email.com</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <button class="btn">Add Student</button>
+</div>
+
+</body>
+</html>
